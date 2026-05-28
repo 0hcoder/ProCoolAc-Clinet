@@ -143,7 +143,7 @@ export default function Header() {
         <div className="flex items-center gap-4">
           <a
             className="hidden lg:flex items-center gap-2 font-label-sm text-xs font-bold text-secondary bg-secondary-fixed px-5 py-2.5 rounded-full hover:bg-secondary hover:text-white border border-secondary/20 transition-all duration-300 hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
-            href="tel:919318366402"
+            href="tel:919999999999"
           >
             <Phone className="w-4 h-4" />
             EMERGENCY CALL
@@ -188,7 +188,7 @@ export default function Header() {
             })}
             <a
               className="flex items-center justify-center gap-2 font-label-sm text-xs font-bold text-secondary bg-secondary-fixed py-3 rounded-lg mt-2 border border-secondary/20 hover:bg-secondary hover:text-white transition-all cursor-pointer"
-              href="tel:919318366402"
+              href="tel:919999999999"
             >
               <Phone className="w-4 h-4" />
               EMERGENCY CALL

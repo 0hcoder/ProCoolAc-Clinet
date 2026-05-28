@@ -206,7 +206,7 @@ export default function Hero() {
             </motion.a>
 
             <motion.a
-              href="tel:919318366402"
+              href="tel:919999999999"
               className="bg-transparent border border-arctic-white text-arctic-white px-8 py-4 rounded-lg font-mono text-xs uppercase tracking-widest text-center hover:bg-arctic-white hover:text-primary-container active:scale-95 block transition-all"
               whileHover={{
                 scale: 1.03,

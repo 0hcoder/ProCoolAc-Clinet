@@ -46,7 +46,7 @@ export default function Footer() {
             </a>
             <a
               className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-outline-variant hover:text-secondary-container hover:bg-white/10 transition-all duration-300"
-              href="mailto:Procoolacservice@gmail.com"
+              href="mailto:info@example.com"
               aria-label="Email Link"
             >
               <Mail className="w-4 h-4" />
@@ -86,18 +86,18 @@ export default function Footer() {
             <li className="flex items-start gap-3">
               <PhoneCall className="w-5 h-5 text-secondary-container shrink-0 mt-0.5" />
               <div>
-                <a href="tel:919318366402" className="hover:text-white transition-colors block">
-                  +91 93183 66402
+                <a href="tel:919999999999" className="hover:text-white transition-colors block">
+                  +91 99999 99999
                 </a>
               </div>
             </li>
             <li className="flex items-start gap-3">
               <Mail className="w-5 h-5 text-secondary-container shrink-0 mt-0.5" />
               <a
-                href="mailto:Procoolacservice@gmail.com"
+                href="mailto:info@example.com"
                 className="hover:text-white transition-colors break-all"
               >
-                Procoolacservice@gmail.com
+                info@example.com
               </a>
             </li>
             <li className="flex items-start gap-3">
@@ -112,14 +112,14 @@ export default function Footer() {
           <h4 className="font-headline text-[18px] text-white font-bold mb-4">Location</h4>
           <div className="h-48 w-full rounded-lg overflow-hidden border border-outline-variant/10 shadow-inner">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d200.55984117250125!2d77.27581190946607!3d28.69367406235024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfdd934f407df%3A0xbe1feb4ebe9204ab!2sPro%20Cool%20Ac%20Repair%20and%20Service!5e1!3m2!1sen!2sin!4v1779375584777!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14008.114875231792!2d77.216721!3d28.630453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37b60eac13%3A0x8e09e3e7f0d9c49a!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1625687635293!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style={{ border: 0 }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Pro Cool AC Map Location"
+              title="Pro Cool AC Demo Location Map"
             />
           </div>
         </div>

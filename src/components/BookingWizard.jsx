@@ -40,7 +40,7 @@ export default function BookingWizard() {
     
     // Encode message
     const encodedText = encodeURIComponent(message);
-    const url = `https://wa.me/919318366402?text=${encodedText}`;
+    const url = `https://wa.me/919999999999?text=${encodedText}`;
     
     setWhatsappUrl(url);
     setIsSubmitted(true);
@@ -119,7 +119,7 @@ export default function BookingWizard() {
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                           className="w-full border border-frost-gray dark:border-slate-800 bg-white dark:bg-slate-900 rounded-lg pl-11 pr-3 py-3 text-sm focus:border-secondary dark:focus:border-secondary focus:ring-1 focus:ring-secondary outline-none transition dark:text-white"
-                          placeholder="+91 93183 66402"
+                          placeholder="+91 99999 99999"
                           required
                         />
                       </div>

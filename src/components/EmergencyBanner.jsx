@@ -29,13 +29,13 @@ export default function EmergencyBanner() {
               Direct Hotline
             </p>
             <p className="font-headline text-lg md:text-headline-md text-arctic-white font-extrabold">
-              +91 93183 66402
+              +91 99999 99999
             </p>
           </div>
           
           <motion.a
             className="flex items-center justify-center w-16 h-16 md:w-20 md:h-20 rounded-full bg-success-azure text-white shadow-2xl shadow-success-azure/40 group cursor-pointer"
-            href="tel:919318366402"
+            href="tel:919999999999"
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.95 }}
           >
