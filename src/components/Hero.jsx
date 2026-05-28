@@ -130,7 +130,7 @@ export default function Hero() {
           initial={{ scale: 1.1, opacity: 0.35 }}
           animate={{ scale: 1.02, opacity: 0.45 }}
           transition={{ duration: 15, ease: "easeOut" }}
-          alt="Pro Cool AC Technician"
+          alt="Demo AC Technician"
           className="w-full h-full object-cover select-none"
           src="https://lh3.googleusercontent.com/aida/ADBb0uhs53HIvUlWnDOd1nCaePxqxc422XHuDJ0JGA3w0RIKVYccRUpvO8me7oyavRUWW0jxz7giFGFr4nngltq8sX-bEuL7YLC9QO5XTnDxL-f55eBzIlb--B7dpeKuXrqMOTOaD-Ff4ZVdN2FTi5MkQX0xkTmQTcptsq6X9Y6uwexMPYCEu2NKW2uNxARCbrmciHoEkvYrQxEqsAHC9sgyyd0EdSc827PFXtcluGjIe-Zr-YsjVGxlogQbKkbc"
         />

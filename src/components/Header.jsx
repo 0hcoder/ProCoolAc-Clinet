@@ -102,12 +102,12 @@ export default function Header() {
           >
             <img
               src="/favicon.svg"
-              alt="Pro Cool AC Logo"
+              alt="Your Logo"
               className="w-8 h-8 rounded-lg shadow-sm border border-secondary/10 group-hover:scale-105 transition-transform duration-300"
             />
           </motion.div>
           <span className="font-headline text-lg md:text-headline-md font-extrabold text-black dark:text-white tracking-tight">
-            Pro Cool <span className="text-secondary">AC</span>
+            Your <span className="text-secondary">Logo</span>
           </span>
         </a>
 

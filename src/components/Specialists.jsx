@@ -46,11 +46,11 @@ export default function Specialists() {
     <section className="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="about">
       <div className="text-center mb-16 space-y-4">
         <h2 className="font-headline text-3xl md:text-headline-lg font-bold text-black dark:text-white">
-          Why Choose Pro Cool AC?
+          Why Choose Us?
         </h2>
         <div className="w-20 h-1 bg-secondary mx-auto mb-4 rounded-full"></div>
         <p className="font-body text-on-surface-variant dark:text-slate-400 text-sm md:text-body-lg max-w-2xl mx-auto">
-          Our certified, experienced team delivers high-quality air conditioning solutions across Delhi.
+          Our certified, experienced team delivers high-quality air conditioning solutions.
         </p>
       </div>
 

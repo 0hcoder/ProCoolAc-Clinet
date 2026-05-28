@@ -18,7 +18,7 @@ export default function Testimonials() {
       role: "2 months ago",
       stars: 5,
       comment:
-        "I contacted Pro Cool AC Repair for AC repair and service at my home. I was facing cooling problem in my split AC and they responded very fast. The technician arrived on time and did complete checking including gas pressure, filter cleaning",
+        "I contacted this team for AC repair and service at my home. I was facing cooling problem in my split AC and they responded very fast. The technician arrived on time and did complete checking including gas pressure, filter cleaning",
     },
     {
       initials: "VS",

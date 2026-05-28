@@ -28,7 +28,7 @@ export default function BookingWizard() {
     const requestTime = new Date().toLocaleString("en-IN", options);
 
     // Construct a beautifully formatted WhatsApp booking message
-    const message = `*❄️ PRO COOL AC REPAIR & SERVICE - SERVICE BOOKING ❄️*\n` +
+    const message = `*❄️ DEMO AC REPAIR & SERVICE - SERVICE BOOKING ❄️*\n` +
                     `──────────────────────\n` +
                     `👤 *Customer Name:* ${name}\n` +
                     `📞 *Contact Number:* ${phone}\n` +

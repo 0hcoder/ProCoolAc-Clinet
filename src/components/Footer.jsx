@@ -9,15 +9,15 @@ export default function Footer() {
           <div className="flex items-center gap-2 mb-4">
             <img
               src="/favicon.svg"
-              alt="Pro Cool AC Logo"
+              alt="Your Logo"
               className="w-7 h-7 rounded-md border border-secondary-container/20 animate-pulse"
             />
             <span className="font-headline text-xl font-extrabold text-white tracking-tight">
-              Pro Cool <span className="text-secondary-container">AC</span>
+              Your <span className="text-secondary-container">Logo</span>
             </span>
           </div>
           <p className="font-body text-outline-variant text-sm leading-relaxed max-w-xs">
-            Pro Cool AC Repair and Service offers fast, affordable air conditioning repairs and maintenance across Delhi to keep your home cool all year.
+            This demo landing page offers modern, fast, and affordable air conditioning repairs and maintenance template layout to keep homes cool all year.
           </p>
           <div className="flex gap-4 pt-2">
             <a
@@ -119,7 +119,7 @@ export default function Footer() {
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Pro Cool AC Demo Location Map"
+              title="Demo Location Map"
             />
           </div>
         </div>
@@ -127,7 +127,7 @@ export default function Footer() {
 
       {/* Footer Bottom */}
       <div className="mt-12 pt-8 border-t border-outline-variant/10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-outline-variant text-xs">
-        <p>© 2026 Pro Cool AC Repair & Service. All Rights Reserved.</p>
+        <p>© 2026 Demo AC Repair & Service. All Rights Reserved.</p>
         <div className="flex gap-6 font-medium">
           <a className="hover:text-secondary-fixed transition-colors" href="#">
             Privacy Policy
